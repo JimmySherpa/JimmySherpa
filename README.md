@@ -14,4 +14,6 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JimmySherpa/JimmySherpa/main/opsmind-dark.svg"><img width="410" src="https://raw.githubusercontent.com/JimmySherpa/JimmySherpa/main/opsmind-light.svg" alt="OpsMind: transcribes meetings, then pulls out tasks, decisions and ideas. Internal tool."></picture>
 </p>
 
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JimmySherpa/JimmySherpa/main/stats-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/JimmySherpa/JimmySherpa/main/stats-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JimmySherpa/JimmySherpa/main/stats-dark.svg"><img width="100%" src="https://raw.githubusercontent.com/JimmySherpa/JimmySherpa/main/stats-light.svg" alt="My GitHub stats: contributions, streaks and languages, updated daily"></picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JimmySherpa/JimmySherpa/main/stack-dark.svg"><img width="100%" src="https://raw.githubusercontent.com/JimmySherpa/JimmySherpa/main/stack-light.svg" alt="Tools I use: TypeScript, React, Next.js, Tailwind CSS, Node.js, Python, FastAPI, PostgreSQL, Prisma, MongoDB, Cloudflare and Vercel."></picture>
